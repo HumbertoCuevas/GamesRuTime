@@ -3,11 +3,11 @@
    ========================================================================== */
 
 :root {
-    --upemor-green: #1764cc;
-    --upemor-dark-green: #104d9e;
-    --upemor-gold: #ff5968;
-    --upemor-light-gray: #f8f9fa;
-    --upemor-dark-gray: #212529;
+    --sega-blue: #1764cc;
+    --sega-dark-blue: #104d9e;
+    --sega-coral: #ff5968;
+    --sega-light-gray: #f8f9fa;
+    --sega-dark-gray: #212529;
 }
 
 body {
@@ -19,32 +19,32 @@ body {
 
 /* Personalización de colores Institucionales */
 .bg-primary {
-    background-color: var(--upemor-green) !important;
+    background-color: var(--sega-blue) !important;
 }
 
 .text-primary {
-    color: var(--upemor-green) !important;
+    color: var(--sega-blue) !important;
 }
 
 .btn-primary {
-    background-color: var(--upemor-green);
-    border-color: var(--upemor-green);
+    background-color: var(--sega-blue);
+    border-color: var(--sega-blue);
 }
 
 .btn-primary:hover, 
 .btn-primary:focus {
-    background-color: var(--upemor-dark-green);
-    border-color: var(--upemor-dark-green);
+    background-color: var(--sega-dark-blue);
+    border-color: var(--sega-dark-blue);
 }
 
 .btn-outline-primary {
-    color: var(--upemor-green);
-    border-color: var(--upemor-green);
+    color: var(--sega-blue);
+    border-color: var(--sega-blue);
 }
 
 .btn-outline-primary:hover {
-    background-color: var(--upemor-green);
-    border-color: var(--upemor-green);
+    background-color: var(--sega-blue);
+    border-color: var(--sega-blue);
     color: #ffffff;
 }
 
@@ -63,12 +63,12 @@ body {
 }
 
 .hover-warning:hover {
-    color: var(--upemor-gold) !important;
+    color: var(--sega-coral) !important;
 }
 
 /* Sección Hero */
 .hero-section {
-    background: linear-gradient(135deg, var(--upemor-green) 0%, #101e43 100%);
+    background: linear-gradient(135deg, var(--sega-blue) 0%, #101e43 100%);
     box-shadow: inset 0 -10px 20px rgba(0, 0, 0, 0.15);
 }
 
@@ -93,7 +93,7 @@ body {
 }
 
 .hover-primary:hover {
-    color: var(--upemor-green) !important;
+    color: var(--sega-blue) !important;
 }
 
 /* Clases Útiles */
