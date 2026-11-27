@@ -20,7 +20,16 @@
                 <div class="col-md-4 carrera-card" data-nombre="<?= htmlspecialchars(strtolower($game->getName()), ENT_QUOTES, 'UTF-8') ?>">
                     <div class="card h-100 shadow-sm border-0 hover-lift text-center">
                         <div class="card-body p-4">
-                            <img class="game-art mx-auto mb-3" loading="lazy" src="<?= $base ?>/resources/imagenes/<?= htmlspecialchars($game->getImage(), ENT_QUOTES, 'UTF-8') ?>" alt="Ilustracion tematica de <?= htmlspecialchars($game->getName(), ENT_QUOTES, 'UTF-8') ?>">
+                            <?php
+                            $image = $game->getImage();
+                            if ($image === 'sonic.webp') {
+                                $image = 'sonic.jpe';
+                            }
+                            if (!is_file(dirname(__DIR__, 2) . '/resources/imagenes/' . basename($image))) {
+                                $image = 'sin-imagen.svg';
+                            }
+                            ?>
+                            <img class="game-art mx-auto mb-3" loading="lazy" src="<?= $base ?>/resources/imagenes/<?= htmlspecialchars($image, ENT_QUOTES, 'UTF-8') ?>" alt="Ilustracion tematica de <?= htmlspecialchars($game->getName(), ENT_QUOTES, 'UTF-8') ?>">
                             <h3 class="h5 fw-bold mb-2"><?= htmlspecialchars($game->getName(), ENT_QUOTES, 'UTF-8') ?></h3>
                             <p class="text-muted small"><?= htmlspecialchars($game->getDescription(), ENT_QUOTES, 'UTF-8') ?></p>
                             <p class="fw-bold text-primary mb-2">$<?= number_format($game->getPrice(), 2) ?> MXN</p>

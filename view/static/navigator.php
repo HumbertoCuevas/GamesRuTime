@@ -7,9 +7,7 @@
         <div class="collapse navbar-collapse" id="navbarMain">
             <ul class="navbar-nav me-auto mb-2 mb-lg-0 w-100 justify-content-around fw-semibold">
                 <li class="nav-item"><a class="nav-link active" href="<?= $base ?>/"><i class="fa-solid fa-house me-1"></i> Inicio</a></li>
-                <li class="nav-item"><a class="nav-link" href="<?= $base ?>/#institucion"><i class="fa-solid fa-building me-1"></i> Tienda</a></li>
                 <li class="nav-item"><a class="nav-link" href="<?= $base ?>/juegos/main"><i class="fa-solid fa-gamepad me-1"></i> Videojuegos</a></li>
-                <li class="nav-item"><a class="nav-link" href="<?= $base ?>/admisiones"><i class="fa-solid fa-file-pen me-1"></i> Como comprar</a></li>
                 <li class="nav-item"><a class="nav-link" href="<?= $base ?>/noticias"><i class="fa-solid fa-newspaper me-1"></i> Novedades</a></li>
                 <li class="nav-item"><a class="nav-link" href="<?= $base ?>/#contacto"><i class="fa-solid fa-envelope me-1"></i> Contacto</a></li>
                 <?php if (($_SESSION['login'] ?? 0) === 1): ?>

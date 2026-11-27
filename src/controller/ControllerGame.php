@@ -11,7 +11,7 @@ class ControllerGame extends Controller {
         if (trim($object->getName()) === '') throw new Exception('Proporciona el nombre del juego');
         if (trim($object->getDescription()) === '') throw new Exception('Proporciona una descripcion');
         if ($object->getPrice() < 0 || $object->getPrice() > 100000) throw new Exception('El precio debe estar entre 0 y 100000');
-        if (!in_array($object->getImage(), ['sonic.webp','streets.webp','golden.webp','outrun.webp','shinobi.webp','space.webp','sin-imagen.svg'], true)) throw new Exception('Selecciona una imagen del catalogo');
+        if (!in_array($object->getImage(), ['angrybirds.webp','bayoneta.webp','migamitensei.jpe','persona5.jpe','sonic.jpe','yakuza0.jpg','sin-imagen.svg'], true)) throw new Exception('Selecciona una imagen del catalogo');
         return true;
     }
     public function main(): void {

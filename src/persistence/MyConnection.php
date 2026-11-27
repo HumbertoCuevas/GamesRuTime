@@ -11,7 +11,7 @@ class MyConnetion {
         if (self::$instance === null) self::$instance = new self();
         return self::$instance;
     }
-    private function __construct(string $host='127.0.0.1', string $user='root', string $password='', string $database='sega_juegos', int $port=3306) {
+    private function __construct(string $host='127.0.0.1', string $user='root', string $password='', string $database='sega_juegos', int $port=3307) {
         $this->host = getenv('DB_HOST') ?: $host;
         $this->user = getenv('DB_USER') !== false ? getenv('DB_USER') : $user;
         $this->password = getenv('DB_PASSWORD') !== false ? getenv('DB_PASSWORD') : $password;

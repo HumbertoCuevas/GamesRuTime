@@ -39,3 +39,4 @@ $pageContent = ob_get_clean();
     <script src="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>/resources/main.js"></script>
 </body>
 </html>
+    

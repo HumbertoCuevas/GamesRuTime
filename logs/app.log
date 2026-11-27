@@ -1,0 +1,2 @@
+[2026-11-27 22:47:09] [ERROR] Fallo la conexion a MariaDB {"error":"SQLSTATE[HY000] [2054] The server requested authentication method unknown to the client [auth_gssapi_client]"}
+[2026-11-27 22:47:10] [ERROR] Fallo la conexion a MariaDB {"error":"SQLSTATE[HY000] [2054] The server requested authentication method unknown to the client [auth_gssapi_client]"}
