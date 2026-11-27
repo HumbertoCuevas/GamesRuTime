@@ -1,0 +1,122 @@
+/* ==========================================================================
+   Estilos Personalizados - SEGA Game Store (style.css)
+   ========================================================================== */
+
+:root {
+    --upemor-green: #1764cc;
+    --upemor-dark-green: #104d9e;
+    --upemor-gold: #ff5968;
+    --upemor-light-gray: #f8f9fa;
+    --upemor-dark-gray: #212529;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    color: #333333;
+    background-color: #ffffff;
+    line-height: 1.6;
+}
+
+/* Personalización de colores Institucionales */
+.bg-primary {
+    background-color: var(--upemor-green) !important;
+}
+
+.text-primary {
+    color: var(--upemor-green) !important;
+}
+
+.btn-primary {
+    background-color: var(--upemor-green);
+    border-color: var(--upemor-green);
+}
+
+.btn-primary:hover, 
+.btn-primary:focus {
+    background-color: var(--upemor-dark-green);
+    border-color: var(--upemor-dark-green);
+}
+
+.btn-outline-primary {
+    color: var(--upemor-green);
+    border-color: var(--upemor-green);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--upemor-green);
+    border-color: var(--upemor-green);
+    color: #ffffff;
+}
+
+/* Logotipo */
+.logo-img {
+    transition: transform 0.3s ease;
+}
+
+.logo-img:hover {
+    transform: scale(1.05);
+}
+
+.hover-light:hover {
+    color: #ffffff !important;
+    text-decoration: underline;
+}
+
+.hover-warning:hover {
+    color: var(--upemor-gold) !important;
+}
+
+/* Sección Hero */
+.hero-section {
+    background: linear-gradient(135deg, var(--upemor-green) 0%, #101e43 100%);
+    box-shadow: inset 0 -10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.hero-bg-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.05) 0%, rgba(0, 0, 0, 0.3) 100%);
+    pointer-events: none;
+}
+
+/* Efectos Hover */
+.hover-lift {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.hover-lift:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12) !important;
+}
+
+.hover-primary:hover {
+    color: var(--upemor-green) !important;
+}
+
+/* Clases Útiles */
+.display-none {
+    display: none !important;
+}
+h2{
+    color: #101e43;
+}
+/* Solo ajustes tematicos, sin cambiar la composicion Bootstrap original. */
+.bg-success { background-color: #2187be !important; }
+.btn-outline-success { color: #2187be; border-color: #2187be; }
+.btn-outline-success:hover { background: #2187be; color: #fff; }
+.btn-warning, .bg-warning { background-color: #ffca42 !important; border-color: #ffca42 !important; }
+.text-warning { color: #ffca42 !important; }
+.btn-outline-warning { border-color: #d89529; color: #946211; }
+.btn-outline-warning:hover { background: #ffca42; color: #101e43; border-color: #ffca42; }
+body { background-color: #fff; }
+.hero-section { background: linear-gradient(135deg, #1459bc 0%, #101e43 100%); }
+.hero-bg-overlay { background: radial-gradient(circle at 20% 20%, rgba(255,255,255,.1),transparent 45%), linear-gradient(125deg, transparent 60%, rgba(255,89,104,.17)); }
+.game-art { width: 120px; height: 120px; object-fit: cover; border-radius: 14px; display: block; box-shadow: 0 8px 20px rgba(7,39,94,.13); }
+.game-actions { display: flex; align-items: center; flex-wrap: wrap; justify-content: center; gap: 7px; }
+.game-actions .btn { white-space: nowrap; }
+.project-info { line-height: 1.7; color: rgba(255,255,255,.88); }
+#filter-carreras:focus { border-color: #2876d9; box-shadow: 0 0 0 .2rem rgba(40,118,217,.18); }
+:focus-visible { outline: 3px solid #ffca42; outline-offset: 2px; }

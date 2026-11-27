@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="116" viewBox="0 0 220 116" role="img" aria-label="SEGA GAME STORE logo">
+ <rect x="0" y="0" width="220" height="116" rx="14" fill="#ffffff"/>
+ <rect x="7" y="7" width="206" height="102" rx="10" fill="#101e43"/>
+ <g fill="none" stroke="#44adff" stroke-width="4" stroke-linejoin="round"><path d="M31 34h49v10H43v8h37v10H31v-9h38v-8H31z"/><path d="M87 34h44v9h-33v10h31v9H87z"/><path d="M138 34h48v28h-48zM149 44v8h25v-8"/></g>
+ <text x="110" y="87" font-family="Arial,sans-serif" font-size="15" font-weight="900" letter-spacing="4" text-anchor="middle" fill="#fff">GAME STORE</text>
+ <path d="M39 95H181" stroke="#ff525c" stroke-width="4" stroke-linecap="round"/>
+</svg>
