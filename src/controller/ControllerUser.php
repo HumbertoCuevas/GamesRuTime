@@ -52,7 +52,7 @@ class ControllerUser extends Controller {
         try {
             if ($_SERVER['REQUEST_METHOD']!=='POST') {header('Location: ../user/main');exit;}
             $objUser=$this->getRepository()->getById((int)($_POST['id']??0));
-            if ($objUser===null) throw new Exception('Usuario no encontrado');
+            if ($objUser===null) { $objUser=new User(); throw new Exception('Usuario no encontrado'); }
         } catch (Throwable $ex) { $errors[]=$ex->getMessage(); }
         require dirname(__DIR__,2).'/view/user/dataUserView.php';
     }

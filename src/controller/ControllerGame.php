@@ -46,7 +46,7 @@ class ControllerGame extends Controller {
         try {
             if ($_SERVER['REQUEST_METHOD']!=='POST') { header('Location: ../juegos/main'); exit; }
             $objGame=$this->getRepository()->getById((int)($_POST['id']??0));
-            if ($objGame===null) throw new Exception('Juego no encontrado');
+            if ($objGame===null) { $objGame=new Game(); throw new Exception('Juego no encontrado'); }
         } catch (Throwable $ex) { $errors[]=$ex->getMessage(); }
         require dirname(__DIR__,2).'/view/game/dataGameView.php';
     }
