@@ -18,7 +18,7 @@
                     <?php if (!empty($project['github']) && filter_var($project['github'], FILTER_VALIDATE_URL) && in_array(parse_url($project['github'], PHP_URL_HOST), ['github.com','www.github.com'], true)): ?>
                         <a class="link-light fw-semibold" href="<?= htmlspecialchars($project['github'], ENT_QUOTES, 'UTF-8') ?>" target="_blank" rel="noopener noreferrer">Ver repositorio publico</a>
                     <?php else: ?>
-                        <span> PENDIENTE: agrega tu enlace real en config.php</span>
+                        <span> </span>
                     <?php endif; ?>
                     </div>
                 </div>

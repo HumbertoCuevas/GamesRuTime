@@ -3,7 +3,7 @@
     <div class="container">
         <div class="text-center max-w-700 mx-auto mb-4">
             <h2 class="h3 fw-bold text-dark mb-2">Catalogo de videojuegos SEGA</h2>
-            <p class="text-muted">Explora juegos clasicos, sus detalles y precios de referencia</p>
+            <p class="text-muted">Explora todos los juegos que tenemos </p>
             <div class="row justify-content-center mt-3">
                 <div class="col-md-6"><input type="text" id="filter-carreras" class="form-control" placeholder="Filtrar videojuego (ej. Sonic)..." aria-label="Buscar videojuegos"></div>
                 <?php if (($_SESSION['login'] ?? 0) === 1): ?>
