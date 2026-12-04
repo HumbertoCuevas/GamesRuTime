@@ -15,7 +15,7 @@
                     <li class="nav-item"><a class="nav-link" href="<?= $base ?>/pedidos/main"><i class="fa-solid fa-cart-shopping me-1"></i> Pedidos</a></li>
                     <li class="nav-item"><a class="nav-link" href="<?= $base ?>/ofertas/main"><i class="fa-solid fa-tags me-1"></i> Ofertas</a></li>
                     <li class="nav-item"><a class="nav-link" href="<?= $base ?>/metricas"><i class="fa-solid fa-chart-simple me-1"></i> Panel</a></li>
-                    <li class="nav-item"><a class="nav-link" href="<?= $base ?>/user/main"><i class="fa-solid fa-users me-1"></i> Usuarios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="<?= $base ?>/usuario/main"><i class="fa-solid fa-users me-1"></i> Usuarios</a></li>
                 <?php endif; ?>
             </ul>
         </div>
