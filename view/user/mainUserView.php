@@ -4,7 +4,7 @@
             <h2 class="h3 fw-bold text-dark mb-2">Usuarios</h2>
             <p class="text-muted">Lista de usuarios del sistema</p>
             <div class="row justify-content-center mt-3">
-                <div class="col-md-6"><input type="text" id="filter-carreras" class="form-control" placeholder="Filtrar por nombre..." aria-label="Filtrar usuarios"></div>
+                <div class="col-md-6"><input type="text" id="filter-carreras" class="form-control" placeholder="Filtrar por nombre" aria-label="Filtrar usuarios"></div>
                 <div class="col-md-3"><a href="<?= $base ?>/user/new" class="btn btn-outline-primary btn-sm mt-2">Agregar nuevo usuario</a></div>
                 <div class="col-md-12">
                     <?php foreach($errors as $error): ?><p class="text-danger"><?= htmlspecialchars($error, ENT_QUOTES, 'UTF-8') ?></p><?php endforeach; ?>

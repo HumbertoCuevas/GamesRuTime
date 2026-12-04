@@ -22,7 +22,7 @@ $pageContent = ob_get_clean();
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Juegos de SEGA 😁</title>
-    <meta name="description" content="Catalogo tematico de videojuegos de SEGA, proyecto academico PHP MVC.">
+    <meta name="description" content="Catalogo tematico de videojuegos de SEGA proyecto academico PHP MVC">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
     <link rel="stylesheet" href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>/resources/style.css">

@@ -4,7 +4,7 @@
             <h2 class="h3 fw-bold text-dark mb-2">Estudios Desarrolladores</h2>
             <p class="text-muted">Equipos creadores de los titulos del catalogo SEGA</p>
             <div class="row justify-content-center mt-3">
-                <div class="col-md-6"><input type="text" id="filter-carreras" class="form-control" placeholder="Filtrar estudio..."></div>
+                <div class="col-md-6"><input type="text" id="filter-carreras" class="form-control" placeholder="Filtrar estudio"></div>
                 <?php if (($_SESSION['login'] ?? 0) === 1): ?>
                 <div class="col-md-3"><a href="<?= $base ?>/estudios/new" class="btn btn-outline-primary btn-sm mt-2">Agregar nuevo estudio</a></div>
                 <?php endif; ?>

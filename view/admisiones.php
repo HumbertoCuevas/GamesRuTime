@@ -5,7 +5,7 @@
             <div class="col-lg-8" id="institucion">
                 <span class="badge bg-warning text-dark fs-6 mb-3 fw-bold px-3 py-2 rounded-pill"><?= $isGuide ? 'Guia de la tienda' : 'Videojuegos clasicos SEGA' ?></span>
                 <h2 class="display-5 fw-bold mb-3 text-white"><?= $isGuide ? 'Como explorar nuestros videojuegos' : 'Descubre los juegos que marcaron una epoca' ?></h2>
-                <p class="lead mb-4"><?= $isGuide ? 'Entra al catalogo, busca tu juego favorito y utiliza Ver detalles para consultar su descripcion y precio de referencia. Este proyecto de clase no procesa compras, pedidos ni pagos reales.' : 'Explora nuestro catalogo tematico de videojuegos SEGA, conoce sus detalles y precios de referencia. Una experiencia retro con acceso al panel administrativo.' ?></p>
+                <p class="lead mb-4"><?= $isGuide ? 'Entra al catalogo busca tu juego favorito y utiliza Ver detalles para consultar su descripcion y precio de referencia Este proyecto de clase no procesa compras pedidos ni pagos reales' : 'Explora nuestro catalogo tematico de videojuegos SEGA conoce sus detalles y precios de referencia Una experiencia retro con acceso al panel administrativo' ?></p>
                 <a href="<?= $base ?>/juegos/main" class="btn btn-warning btn-lg fw-bold px-4 shadow">Explorar videojuegos <i class="fa-solid fa-arrow-right ms-1"></i></a>
                 <div class="project-info small mt-4 pt-3 border-top border-light border-opacity-25">
                     <div><strong>Institucion:</strong> <?= htmlspecialchars($project['institucion'], ENT_QUOTES, 'UTF-8') ?></div>

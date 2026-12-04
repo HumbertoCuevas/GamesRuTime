@@ -9,7 +9,7 @@
                 <input type="hidden" name="id" value="<?= $objConsole->getId() ?>">
                 <div class="row justify-content-center mt-3"><div class="col-md-6"><input type="text" name="name" class="form-control" placeholder="Nombre de la consola" value="<?= htmlspecialchars($objConsole->getName(), ENT_QUOTES, 'UTF-8') ?>" required></div></div>
                 <div class="row justify-content-center mt-3"><div class="col-md-6"><input type="number" name="release_year" class="form-control" placeholder="Ano de lanzamiento" value="<?= $objConsole->getReleaseYear() ?>" required></div></div>
-                <div class="row justify-content-center mt-3"><div class="col-md-6"><input type="text" name="generation" class="form-control" placeholder="Generacion (ej. 16 bits)" value="<?= htmlspecialchars($objConsole->getGeneration(), ENT_QUOTES, 'UTF-8') ?>" required></div></div>
+                <div class="row justify-content-center mt-3"><div class="col-md-6"><input type="text" name="generation" class="form-control" placeholder="Generacion 16 bits" value="<?= htmlspecialchars($objConsole->getGeneration(), ENT_QUOTES, 'UTF-8') ?>" required></div></div>
                 <div class="row justify-content-center mt-3"><div class="col-md-6"><input type="text" name="description" class="form-control" placeholder="Descripcion" value="<?= htmlspecialchars($objConsole->getDescription(), ENT_QUOTES, 'UTF-8') ?>" required></div></div>
                 <div class="row justify-content-center mt-3"><div class="col-md-6"><input type="number" step="0.01" name="price" class="form-control" placeholder="Precio en MXN" value="<?= $objConsole->getPrice() ?>" required></div></div>
                 <div class="row justify-content-center mt-3">

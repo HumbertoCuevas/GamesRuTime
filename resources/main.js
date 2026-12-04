@@ -16,7 +16,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const title = button.getAttribute('data-carrera') || 'Elemento';
             const description = button.getAttribute('data-description') || '';
             const price = button.getAttribute('data-price') || '';
-            alert(`${title}${description ? '\n' + description : ''}${price ? '\nPrecio de ejemplo: $' + price + ' MXN' : ''}`);
+            alert(`${title}${description ? '\n' + description : ''}${price ? '\nPrecio: $' + price + ' MXN' : ''}`);
         });
     });
 

@@ -4,7 +4,7 @@
             <h2 class="h3 fw-bold text-dark mb-2">Consolas SEGA</h2>
             <p class="text-muted">Catalogo de consolas clasicas de SEGA</p>
             <div class="row justify-content-center mt-3">
-                <div class="col-md-6"><input type="text" id="filter-carreras" class="form-control" placeholder="Filtrar consola..."></div>
+                <div class="col-md-6"><input type="text" id="filter-carreras" class="form-control" placeholder="Filtrar consola"></div>
                 <?php if (($_SESSION['login'] ?? 0) === 1): ?>
                 <div class="col-md-3"><a href="<?= $base ?>/consolas/new" class="btn btn-outline-primary btn-sm mt-2">Agregar nueva consola</a></div>
                 <?php endif; ?>
