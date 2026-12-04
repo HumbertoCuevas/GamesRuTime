@@ -23,4 +23,3 @@ require_once __DIR__ . '/controller/ControllerStudio.php';
 require_once __DIR__ . '/controller/ControllerOrderItem.php';
 require_once __DIR__ . '/controller/ControllerOffer.php';
 $frontController = new FrontController();
-// Conexion PDO diferida: las paginas informativas abren aun sin importar SQL.

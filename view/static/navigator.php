@@ -1,4 +1,3 @@
-<!-- Barra de navegacion: conserva el layout Bootstrap original del proyecto -->
 <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top shadow-sm" aria-label="Navegacion principal">
     <div class="container">
         <h2 class="visually-hidden">Navegacion principal</h2>

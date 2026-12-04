@@ -1,4 +1,3 @@
-<!-- Tarjetas de usuarios: mismo estilo que la referencia -->
 <section id="oferta" class="py-5 bg-light border-top">
     <div class="container">
         <div class="text-center max-w-700 mx-auto mb-4">

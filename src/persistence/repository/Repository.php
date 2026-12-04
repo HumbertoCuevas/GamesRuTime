@@ -21,7 +21,6 @@ abstract class Repository {
         }
         unset($data['id']);
         $pairs = implode(', ', array_map(fn($v) => '`'.$v.'` = :'.$v, array_keys($data)));
-        // UPDATE conserva el ID y no borra/recrea la fila como REPLACE INTO.
         MyConnetion::getInstance()->execute("UPDATE `{$this->table}` SET {$pairs} WHERE id = :id", $data+['id'=>$id]);
         return true;
     }

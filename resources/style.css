@@ -1,7 +1,3 @@
-/* ==========================================================================
-   Estilos Personalizados - SEGA Game Store (style.css)
-   ========================================================================== */
-
 :root {
     --sega-blue: #1764cc;
     --sega-dark-blue: #104d9e;
@@ -17,7 +13,6 @@ body {
     line-height: 1.6;
 }
 
-/* Personalización de colores Institucionales */
 .bg-primary {
     background-color: var(--sega-blue) !important;
 }
@@ -48,7 +43,6 @@ body {
     color: #ffffff;
 }
 
-/* Logotipo */
 .logo-img {
     transition: transform 0.3s ease;
 }
@@ -66,7 +60,6 @@ body {
     color: var(--sega-coral) !important;
 }
 
-/* Sección Hero */
 .hero-section {
     background: linear-gradient(135deg, var(--sega-blue) 0%, #101e43 100%);
     box-shadow: inset 0 -10px 20px rgba(0, 0, 0, 0.15);
@@ -82,7 +75,6 @@ body {
     pointer-events: none;
 }
 
-/* Efectos Hover */
 .hover-lift {
     transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
@@ -96,14 +88,12 @@ body {
     color: var(--sega-blue) !important;
 }
 
-/* Clases Útiles */
 .display-none {
     display: none !important;
 }
 h2{
     color: #101e43;
 }
-/* Solo ajustes tematicos, sin cambiar la composicion Bootstrap original. */
 .bg-success { background-color: #2187be !important; }
 .btn-outline-success { color: #2187be; border-color: #2187be; }
 .btn-outline-success:hover { background: #2187be; color: #fff; }

@@ -1,5 +1,4 @@
 <?php
-// Front Controller central: este archivo ejecuta toda peticion web.
 if (session_status() !== PHP_SESSION_ACTIVE) {
     session_start();
 }
@@ -9,12 +8,10 @@ if (empty($_SESSION['csrf'])) {
 require_once dirname(__DIR__) . '/src/loader.php';
 $project = require dirname(__DIR__) . '/config.php';
 
-// Funciona en la raiz del servidor y dentro de una carpeta de XAMPP.
 $dir = str_replace('\\', '/', dirname($_SERVER['SCRIPT_NAME'] ?? '/index.php'));
 $dir = preg_replace('~/public$~i', '', $dir);
 $base = ($dir === '/' || $dir === '.') ? '' : rtrim($dir, '/');
 
-// Renderizar antes del HTML permite los header('Location: ...') del login y el CRUD.
 ob_start();
 $frontController->getRoute();
 $pageContent = ob_get_clean();

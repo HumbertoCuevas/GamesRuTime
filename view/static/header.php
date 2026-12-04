@@ -1,4 +1,3 @@
-<!-- Cabecera Principal: misma estructura del ejemplo original -->
 <header class="bg-dark text-white py-3 border-bottom border-warning border-3">
     <div class="container d-flex flex-wrap justify-content-between align-items-center">
         <div class="d-flex align-items-center gap-3">

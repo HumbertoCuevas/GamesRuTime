@@ -1,4 +1,3 @@
-<!-- Banner hero: conserva la misma disposicion del proyecto original -->
 <?php $isGuide = str_ends_with((string)parse_url($_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH), '/admisiones'); ?>
 <section id="admisiones" class="hero-section text-white text-center py-5 position-relative overflow-hidden">
     <div class="container py-4 position-relative z-1">

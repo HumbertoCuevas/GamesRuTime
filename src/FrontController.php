@@ -16,7 +16,6 @@ class FrontController {
         $route='/'.trim($path, '/');
         if (in_array($route,['/index.php','/public/index.php'], true)) $route='/';
         $auth = ($_SESSION['login'] ?? 0) === 1;
-        // 3 secciones CRUD completas bajo autenticacion (Usuarios, Pedidos, Ofertas) + Panel + escrituras
         $locked = [
             '/metricas',
             '/juegos/new','/juegos/edit','/juegos/delete',

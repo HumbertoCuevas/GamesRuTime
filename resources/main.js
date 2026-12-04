@@ -1,6 +1,4 @@
-// Misma interactividad del archivo original, adaptada a videojuegos.
 document.addEventListener('DOMContentLoaded', () => {
-    // 1. Filtro dinamico de tarjetas de juegos y usuarios.
     const filterInput = document.getElementById('filter-carreras');
     const cards = document.querySelectorAll('.carrera-card');
     if (filterInput) {
@@ -13,7 +11,6 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // 2. Botones Ver: mismo comportamiento de alerta que el ejemplo.
     document.querySelectorAll('.btn-carrera-info').forEach((button) => {
         button.addEventListener('click', () => {
             const title = button.getAttribute('data-carrera') || 'Elemento';
@@ -23,14 +20,12 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // Confirmacion minima antes de eliminar, conservando el mismo formulario CRUD.
     document.querySelectorAll('.delete-form').forEach((form) => {
         form.addEventListener('submit', (e) => {
             if (!confirm('Deseas eliminar este registro?')) e.preventDefault();
         });
     });
 
-    // 3. Novedades adicionales: un unico articulo nuevo, como en el original.
     const button = document.getElementById('btn-toggle-noticias');
     const container = document.getElementById('contenedor-noticias');
     if (button && container) {

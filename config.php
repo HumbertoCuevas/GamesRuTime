@@ -6,5 +6,5 @@ return [
     'asignatura' => 'Aplicaciones Web - Unidad 4: Publicacion de Aplicaciones Web',
     'docente' => 'Nancy Zuniga Escobedo',
     'integrantes' => 'Delgado Cosme Bitia Salmai - Cuevas Flores Humberto - Leonardo Felipe Cortez Barbosa',
-    'github' => 'https://github.com/HumbertoCuevas/GamesRuTime',
+    'github' => 'https://github.com/HumbertoCuevas/GamesRuTime.git',
 ];

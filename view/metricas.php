@@ -1,4 +1,3 @@
-<!-- Metricas: mismo estilo original del proyecto; acceso solo con sesion -->
 <?php
 try {
     $gameCount=count((new RepositoryGame())->getAll());

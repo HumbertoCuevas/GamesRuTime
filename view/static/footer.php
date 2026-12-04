@@ -1,4 +1,3 @@
-<!-- Pie de pagina: mismo esquema de dos columnas que el original -->
 <footer class="bg-dark text-white pt-5 pb-3">
     <div class="container">
         <div class="row g-4" id="contacto">
