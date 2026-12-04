@@ -1,6 +1,6 @@
 Options -Indexes
 RewriteEngine On
-# Bloquear codigo interno y bases de datos desde Apache.
+s
 RewriteRule ^(src|view|database|docs|logs)(/|$) - [F,L,NC]
 RewriteRule ^(config\.php|\.git)(/|$) - [F,L,NC]
 RewriteRule ^public/index\.php$ - [L]

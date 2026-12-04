@@ -29,7 +29,7 @@ class MyConnetion {
                 ]);
             } catch (PDOException $ex) {
                 SimpleLogger::getInstance()->error('Fallo la conexion a MariaDB', ['error'=>$ex->getMessage()]);
-                throw new RuntimeException('No se pudo conectar a MariaDB. Importa el SQL y revisa MyConnection.php.');
+                throw new RuntimeException('No se pudo conectar nimodos xd .');
             }
         }
         return $this->pdo;

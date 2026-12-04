@@ -1,3 +1,0 @@
-# GamesRuTime
-
-Repositorio: https://github.com/HumbertoCuevas/GamesRuTime.git
